@@ -1,0 +1,133 @@
+/* Comprehension Review plugin styles */
+
+.comprehension-review-modal {
+  width: min(640px, 90vw);
+}
+
+.comprehension-review-progress {
+  color: var(--text-muted);
+  font-size: var(--font-ui-smaller);
+  margin-bottom: 0.5em;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.comprehension-review-question {
+  margin-top: 0;
+  margin-bottom: 0.75em;
+  line-height: 1.4;
+}
+
+.comprehension-review-answer {
+  width: 100%;
+  min-height: 140px;
+  resize: vertical;
+  padding: 0.6em;
+  border-radius: var(--radius-s);
+  border: 1px solid var(--background-modifier-border);
+  background-color: var(--background-primary);
+  color: var(--text-normal);
+  font-family: inherit;
+  font-size: var(--font-ui-medium);
+}
+
+.comprehension-review-answer:focus {
+  border-color: var(--interactive-accent);
+  outline: none;
+}
+
+.comprehension-review-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5em;
+  margin-top: 1em;
+}
+
+.comprehension-review-score {
+  font-size: var(--font-ui-larger);
+  font-weight: 600;
+  margin-bottom: 0.5em;
+}
+
+.comprehension-review-score-summary {
+  color: var(--text-normal);
+}
+
+.comprehension-review-score-good {
+  color: var(--text-success, #4caf50);
+}
+
+.comprehension-review-score-mid {
+  color: var(--text-warning, #e0a02c);
+}
+
+.comprehension-review-score-bad {
+  color: var(--text-error, #e05252);
+}
+
+.comprehension-review-feedback {
+  color: var(--text-normal);
+  line-height: 1.5;
+}
+
+.comprehension-review-missed-label {
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-top: 0.5em;
+}
+
+.comprehension-review-missed-list {
+  margin-top: 0.25em;
+  color: var(--text-muted);
+}
+
+.comprehension-review-summary-list {
+  margin-top: 0.5em;
+}
+
+.comprehension-review-summary-list li {
+  margin-bottom: 0.35em;
+}
+
+/* Status bar */
+
+.comprehension-review-status {
+  cursor: pointer;
+}
+
+.comprehension-review-status:hover {
+  color: var(--text-accent);
+}
+
+/* Side panel */
+
+.comprehension-review-due-panel {
+  padding: 0.5em;
+}
+
+.comprehension-review-due-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.comprehension-review-due-list li {
+  padding: 0.3em 0;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.comprehension-review-due-link {
+  color: var(--text-normal);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.comprehension-review-due-link:hover {
+  color: var(--interactive-accent);
+  text-decoration: underline;
+}
+
+.comprehension-review-empty {
+  color: var(--text-muted);
+  font-style: italic;
+}
